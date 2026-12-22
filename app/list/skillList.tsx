@@ -38,15 +38,13 @@ const skillsList = [
     title: "Frontend Development",
     icons: [
       // Core frontend stack first
-      { name: "React Js", icon: <Reactjs {...sizeProp} key={"react"} /> },
       { name: "Next Js", icon: <Next {...sizeProp} key={"next"} /> },
+      { name: "Angular", icon: <AngularIcon size={size} key={"angular"} /> },
+      { name: "React Js", icon: <Reactjs {...sizeProp} key={"react"} /> },
       { name: "Typescript", icon: <TypeScript {...sizeProp} key={"typescript"} /> },
       { name: "Javascript", icon: <Javascript size={size} key={"javascript"} /> },
-
-      // Modern ecosystem
-      { name: "Vue", icon: <Vue size={size} key={"vue"} /> },
       { name: "Nuxt", icon: <Nuxt size={size} key={"nuxt"} /> },
-      { name: "Angular", icon: <AngularIcon size={size} key={"angular"} /> },
+      { name: "Vue", icon: <Vue size={size} key={"vue"} /> },
       { name: "Redux", icon: <ReduxActions {...sizeProp} key={"redux"} /> },
 
       // Styling/UI

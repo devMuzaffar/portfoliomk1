@@ -14,7 +14,8 @@ import {
   TypeScript,
   Vite
 } from "@react-symbols/icons";
-import { SiExpress, SiMui, SiVuetify } from "react-icons/si";
+import { SiExpress, SiMui, SiPrimeng, SiVuetify } from "react-icons/si";
+import AngularIcon from "../components/ui/AngularIcon";
 import Bootstrap from "../components/ui/Bootstrap";
 import CSS from "../components/ui/CSS";
 import HTML from "../components/ui/HTML";
@@ -38,6 +39,19 @@ const reactMuiIcons = [
 // Recent Projects
 //
 export const recentProjects = [
+  // Legal Flow
+  {
+    img: "/assets/projects/legalflow.jpg",
+    title: "Legal Flow",
+    githubLink: "https://github.com/devMuzaffar/LegalFlow",
+    siteLink: "https://legalflow-mk.netlify.app/",
+    icons: [
+      <AngularIcon key={"angular"} />,
+      <SiPrimeng key={"primeng"} />,
+      <Tailwind key={"tailwind"} />,
+      <Supabase key={"supabase"} />,
+    ],
+  },
 
   // IMIS
   {
@@ -105,19 +119,6 @@ export const recentProjects = [
     ],
   },
 
-  // Chaajao Clone
-  {
-    img: "/assets/projects/chaajao.png",
-    title: "Chaajao Clone",
-    githubLink: "https://github.com/devMuzaffar/chaajaonext/",
-    siteLink: "https://chaajaonext.vercel.app/",
-    icons: [
-      <Next key={"next"} />,
-      <Tailwind key={"tailwind"} />,
-      <SiMui key={"mui"} className="text-blue-500" />,
-    ],
-  },
-
 ];
 
 //
@@ -125,8 +126,11 @@ export const recentProjects = [
 //
 export const fullStackProjects = [
 
+  // Legal Flow
+  recentProjects[0],
+
   // Cyber Shield
-  recentProjects[4],
+  recentProjects[5],
 
   // Coin Bounce
   {
@@ -189,9 +193,9 @@ export const fullStackProjects = [
 export const frontendProjects = [
   // Start
 
-  recentProjects[0],
   recentProjects[1],
   recentProjects[2],
+  recentProjects[3],
 
   // GPT 3
   {
@@ -202,7 +206,18 @@ export const frontendProjects = [
     icons: reactTechIcons,
   },
 
-  recentProjects[5],
+  // Chaajao Clone
+  {
+    img: "/assets/projects/chaajao.png",
+    title: "Chaajao Clone",
+    githubLink: "https://github.com/devMuzaffar/chaajaonext/",
+    siteLink: "https://chaajaonext.vercel.app/",
+    icons: [
+      <Next key={"next"} />,
+      <Tailwind key={"tailwind"} />,
+      <SiMui key={"mui"} className="text-blue-500" />,
+    ],
+  },
   
   {
     img: "/assets/projects/dining.webp",

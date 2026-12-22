@@ -12,6 +12,21 @@ export interface ProjectDetails {
 }
 
 export const projectDetailsList: Record<string, ProjectDetails> = {
+  "Legal Flow": {
+    description:
+      "Enterprise eDiscovery and legal governance dashboard for managing litigation matters, custodian legal holds, document review, and compliance audit trails.",
+    features: [
+      "Authentication & RBAC: Supabase Auth with 3 roles, route guards, permission-based UI, and PostgreSQL Row Level Security (RLS).",
+      "Matter & Legal Hold Management: Manage litigation matters, custodians, hold notices, acknowledgements, and preservation reminders.",
+      "Document Review: 3-pane review workspace with semantic/Boolean search, URL-synced filters, PII/PHI/privilege highlighting, redaction, and review coding.",
+      "ECA Command Center: Matter-level KPIs, ingestion pipeline progress, custodian risk breakdown, file-type analytics, and live audit feed.",
+      "Tamper-Evident Audit Logs: Append-only SHA-256 hash-chained logs with integrity verification, tamper simulation, and JSON export.",
+      "Encrypted BYOK Vault: Client-side AES-256-GCM encryption for OpenAI/Gemini API keys; only encrypted data stored in Supabase.",
+      "Production & Processing Tools: Privilege logs, Bates-numbered production manifests, ingestion tracking, deduplication, and OCR retry logging.",
+      "Access Control Matrix: Interactive role-permission overview across discovery, workspace, and governance features.",
+    ],
+  },
+
   "Government IMIS Dashboard": {
     type: "Internal",
     description: 'Centralized 24-module Government MIS dashboard built to track public welfare programs, beneficiary enrollment, and cash disbursements in single platform',

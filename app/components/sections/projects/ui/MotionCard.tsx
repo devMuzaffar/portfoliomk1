@@ -4,6 +4,7 @@ import { JSX } from "react";
 interface motionCardProp {
   children?: React.ReactNode;
   className?: string;
+  listKey?: string | number;
   list: {
     img: string;
     title: string;
@@ -13,11 +14,11 @@ interface motionCardProp {
   }[];
 }
 
-const MotionCard = ({ children, list, className }: motionCardProp) => {
+const MotionCard = ({ children, list, listKey, className }: motionCardProp) => {
   return (
     <AnimatePresence mode="wait">
       <motion.div
-        key={list?.length}
+        key={listKey ?? list?.length}
         className={className}
         initial={{ y: 25, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}

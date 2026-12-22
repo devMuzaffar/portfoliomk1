@@ -73,6 +73,7 @@ const Projects = () => {
         {/* Single Grid with Motion */}
         <MotionCard
           list={projectsList[selectedIndex]}
+          listKey={buttonList[selectedIndex]}
           className="animate grid gap-4 sm:grid-cols-2 md:grid-cols-3"
         >
           {projectsListLimited.map((item, index) => (

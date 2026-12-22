@@ -85,7 +85,7 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
         {/* Scrollable body */}
         <div className="flex min-h-0 flex-col gap-4 overflow-y-auto pb-2 pr-1">
           {/* Image */}
-          <div className="relative aspect-video w-full shrink-0 overflow-hidden rounded-md border border-gray-200 bg-gray-100 dark:border-gray-700 dark:bg-gray-800">
+          <div className="relative aspect-video w-full shrink-0 overflow-hidden rounded-md border h-72 border-gray-200 bg-gray-100 dark:border-gray-700 dark:bg-gray-800">
             {project.img && (
               <Image
                 src={project.img}
